@@ -1,0 +1,26 @@
+[
+  {
+    "id": "sess-1",
+    "title": "Whitefield vehicle thefts weekend trends",
+    "date": "2026-07-26",
+    "pinned": true
+  },
+  {
+    "id": "sess-2",
+    "title": "Cyber fraud logs Mysuru July audit",
+    "date": "2026-07-25",
+    "pinned": false
+  },
+  {
+    "id": "sess-3",
+    "title": "Highest pending FIR stations list",
+    "date": "2026-07-24",
+    "pinned": true
+  },
+  {
+    "id": "sess-4",
+    "title": "Robbery growth rates Dakshina Kannada",
+    "date": "2026-07-22",
+    "pinned": false
+  }
+]

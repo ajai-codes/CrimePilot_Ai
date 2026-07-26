@@ -1,0 +1,106 @@
+{
+  "hotspots": [
+    {
+      "area": "Whitefield",
+      "district": "Bengaluru Urban",
+      "risk_level": "High",
+      "confidence": 88,
+      "expected_crimes": 14,
+      "primary_threat": "Vehicle Theft",
+      "trend": "Increasing"
+    },
+    {
+      "area": "Gokulam",
+      "district": "Mysuru",
+      "risk_level": "Medium",
+      "confidence": 74,
+      "expected_crimes": 8,
+      "primary_threat": "Burglary",
+      "trend": "Stable"
+    },
+    {
+      "area": "Kalignapatna",
+      "district": "Dakshina Kannada",
+      "risk_level": "High",
+      "confidence": 82,
+      "expected_crimes": 11,
+      "primary_threat": "Drug Offence",
+      "trend": "Increasing"
+    },
+    {
+      "area": "Keshwapur",
+      "district": "Dharwad",
+      "risk_level": "Medium",
+      "confidence": 79,
+      "expected_crimes": 7,
+      "primary_threat": "Assault",
+      "trend": "Increasing"
+    },
+    {
+      "area": "Udyambag",
+      "district": "Belagavi",
+      "risk_level": "Low",
+      "confidence": 61,
+      "expected_crimes": 3,
+      "primary_threat": "Theft",
+      "trend": "Decreasing"
+    },
+    {
+      "area": "Super Market Area",
+      "district": "Kalaburagi",
+      "risk_level": "High",
+      "confidence": 85,
+      "expected_crimes": 13,
+      "primary_threat": "Robbery",
+      "trend": "Stable"
+    },
+    {
+      "area": "Gopala Layout",
+      "district": "Shivamogga",
+      "risk_level": "Medium",
+      "confidence": 70,
+      "expected_crimes": 6,
+      "primary_threat": "Domestic Violence",
+      "trend": "Stable"
+    },
+    {
+      "area": "Sira Road",
+      "district": "Tumakuru",
+      "risk_level": "High",
+      "confidence": 80,
+      "expected_crimes": 10,
+      "primary_threat": "Vehicle Theft",
+      "trend": "Increasing"
+    }
+  ],
+  "forecast_next_week": [
+    {
+      "day": "Mon",
+      "predicted_count": 9
+    },
+    {
+      "day": "Tue",
+      "predicted_count": 11
+    },
+    {
+      "day": "Wed",
+      "predicted_count": 8
+    },
+    {
+      "day": "Thu",
+      "predicted_count": 12
+    },
+    {
+      "day": "Fri",
+      "predicted_count": 15
+    },
+    {
+      "day": "Sat",
+      "predicted_count": 18
+    },
+    {
+      "day": "Sun",
+      "predicted_count": 10
+    }
+  ]
+}

@@ -1,0 +1,252 @@
+[
+  {
+    "StationID": "PS-001",
+    "Name": "Dharwad Station 1",
+    "District": "Dharwad"
+  },
+  {
+    "StationID": "PS-002",
+    "Name": "Koppal Station 3",
+    "District": "Koppal"
+  },
+  {
+    "StationID": "PS-003",
+    "Name": "Koppal Station 1",
+    "District": "Koppal"
+  },
+  {
+    "StationID": "PS-004",
+    "Name": "Mysuru Station 3",
+    "District": "Mysuru"
+  },
+  {
+    "StationID": "PS-005",
+    "Name": "Dakshina Kannada Station 1",
+    "District": "Dakshina Kannada"
+  },
+  {
+    "StationID": "PS-006",
+    "Name": "Raichur Station 3",
+    "District": "Raichur"
+  },
+  {
+    "StationID": "PS-007",
+    "Name": "Yadgir Station 2",
+    "District": "Yadgir"
+  },
+  {
+    "StationID": "PS-008",
+    "Name": "Dharwad Station 4",
+    "District": "Dharwad"
+  },
+  {
+    "StationID": "PS-009",
+    "Name": "Hubballi Urban Station 3",
+    "District": "Hubballi Urban"
+  },
+  {
+    "StationID": "PS-010",
+    "Name": "Udupi Station 3",
+    "District": "Udupi"
+  },
+  {
+    "StationID": "PS-011",
+    "Name": "Koppal Station 4",
+    "District": "Koppal"
+  },
+  {
+    "StationID": "PS-012",
+    "Name": "Dakshina Kannada Station 1",
+    "District": "Dakshina Kannada"
+  },
+  {
+    "StationID": "PS-013",
+    "Name": "Chitradurga Station 3",
+    "District": "Chitradurga"
+  },
+  {
+    "StationID": "PS-014",
+    "Name": "Chikkamagaluru Station 1",
+    "District": "Chikkamagaluru"
+  },
+  {
+    "StationID": "PS-015",
+    "Name": "Kolar Station 1",
+    "District": "Kolar"
+  },
+  {
+    "StationID": "PS-016",
+    "Name": "Yadgir Station 2",
+    "District": "Yadgir"
+  },
+  {
+    "StationID": "PS-017",
+    "Name": "Mysuru North Station 4",
+    "District": "Mysuru North"
+  },
+  {
+    "StationID": "PS-018",
+    "Name": "Chamarajanagara Station 2",
+    "District": "Chamarajanagara"
+  },
+  {
+    "StationID": "PS-019",
+    "Name": "Raichur Station 3",
+    "District": "Raichur"
+  },
+  {
+    "StationID": "PS-020",
+    "Name": "Koppal Station 2",
+    "District": "Koppal"
+  },
+  {
+    "StationID": "PS-021",
+    "Name": "Hassan Station 3",
+    "District": "Hassan"
+  },
+  {
+    "StationID": "PS-022",
+    "Name": "Dakshina Kannada Station 1",
+    "District": "Dakshina Kannada"
+  },
+  {
+    "StationID": "PS-023",
+    "Name": "Bangalore Rural Station 2",
+    "District": "Bangalore Rural"
+  },
+  {
+    "StationID": "PS-024",
+    "Name": "Uttara Kannada Station 1",
+    "District": "Uttara Kannada"
+  },
+  {
+    "StationID": "PS-025",
+    "Name": "Belagavi Station 2",
+    "District": "Belagavi"
+  },
+  {
+    "StationID": "PS-026",
+    "Name": "Mysuru Station 3",
+    "District": "Mysuru"
+  },
+  {
+    "StationID": "PS-027",
+    "Name": "Dakshina Kannada Station 1",
+    "District": "Dakshina Kannada"
+  },
+  {
+    "StationID": "PS-028",
+    "Name": "Chitradurga Station 1",
+    "District": "Chitradurga"
+  },
+  {
+    "StationID": "PS-029",
+    "Name": "Chamarajanagara Station 4",
+    "District": "Chamarajanagara"
+  },
+  {
+    "StationID": "PS-030",
+    "Name": "Haveri Station 3",
+    "District": "Haveri"
+  },
+  {
+    "StationID": "PS-031",
+    "Name": "Bidar Station 4",
+    "District": "Bidar"
+  },
+  {
+    "StationID": "PS-032",
+    "Name": "Haveri Station 4",
+    "District": "Haveri"
+  },
+  {
+    "StationID": "PS-033",
+    "Name": "Kalaburagi Station 4",
+    "District": "Kalaburagi"
+  },
+  {
+    "StationID": "PS-034",
+    "Name": "Bidar Station 4",
+    "District": "Bidar"
+  },
+  {
+    "StationID": "PS-035",
+    "Name": "Gadag Station 4",
+    "District": "Gadag"
+  },
+  {
+    "StationID": "PS-036",
+    "Name": "Uttara Kannada Station 2",
+    "District": "Uttara Kannada"
+  },
+  {
+    "StationID": "PS-037",
+    "Name": "Hubballi Urban Station 4",
+    "District": "Hubballi Urban"
+  },
+  {
+    "StationID": "PS-038",
+    "Name": "Kalaburagi Station 2",
+    "District": "Kalaburagi"
+  },
+  {
+    "StationID": "PS-039",
+    "Name": "Tumakuru Station 4",
+    "District": "Tumakuru"
+  },
+  {
+    "StationID": "PS-040",
+    "Name": "Gadag Station 3",
+    "District": "Gadag"
+  },
+  {
+    "StationID": "PS-041",
+    "Name": "Mysuru North Station 4",
+    "District": "Mysuru North"
+  },
+  {
+    "StationID": "PS-042",
+    "Name": "Udupi Station 3",
+    "District": "Udupi"
+  },
+  {
+    "StationID": "PS-043",
+    "Name": "Udupi Station 3",
+    "District": "Udupi"
+  },
+  {
+    "StationID": "PS-044",
+    "Name": "Chikkaballapura Station 2",
+    "District": "Chikkaballapura"
+  },
+  {
+    "StationID": "PS-045",
+    "Name": "Dakshina Kannada Station 2",
+    "District": "Dakshina Kannada"
+  },
+  {
+    "StationID": "PS-046",
+    "Name": "Chikkamagaluru Station 1",
+    "District": "Chikkamagaluru"
+  },
+  {
+    "StationID": "PS-047",
+    "Name": "Dharwad Station 2",
+    "District": "Dharwad"
+  },
+  {
+    "StationID": "PS-048",
+    "Name": "Tumakuru Station 4",
+    "District": "Tumakuru"
+  },
+  {
+    "StationID": "PS-049",
+    "Name": "Chamarajanagar East Station 2",
+    "District": "Chamarajanagar East"
+  },
+  {
+    "StationID": "PS-050",
+    "Name": "Kodagu Station 2",
+    "District": "Kodagu"
+  }
+]

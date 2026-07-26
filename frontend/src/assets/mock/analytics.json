@@ -1,0 +1,324 @@
+{
+  "monthly_trend": [
+    {
+      "month": "Jan",
+      "count": 104
+    },
+    {
+      "month": "Feb",
+      "count": 106
+    },
+    {
+      "month": "Mar",
+      "count": 116
+    },
+    {
+      "month": "Apr",
+      "count": 99
+    },
+    {
+      "month": "May",
+      "count": 103
+    },
+    {
+      "month": "Jun",
+      "count": 117
+    },
+    {
+      "month": "Jul",
+      "count": 83
+    },
+    {
+      "month": "Aug",
+      "count": 58
+    },
+    {
+      "month": "Sep",
+      "count": 65
+    },
+    {
+      "month": "Oct",
+      "count": 54
+    },
+    {
+      "month": "Nov",
+      "count": 53
+    },
+    {
+      "month": "Dec",
+      "count": 42
+    }
+  ],
+  "crime_distribution": [
+    {
+      "category": "Assault",
+      "count": 81
+    },
+    {
+      "category": "Theft",
+      "count": 90
+    },
+    {
+      "category": "Burglary",
+      "count": 75
+    },
+    {
+      "category": "Kidnapping",
+      "count": 64
+    },
+    {
+      "category": "Vehicle Theft",
+      "count": 71
+    },
+    {
+      "category": "Missing Person",
+      "count": 73
+    },
+    {
+      "category": "Domestic Violence",
+      "count": 82
+    },
+    {
+      "category": "Fraud",
+      "count": 71
+    },
+    {
+      "category": "Drug Offence",
+      "count": 81
+    },
+    {
+      "category": "Attempt to Murder",
+      "count": 87
+    },
+    {
+      "category": "Cyber Crime",
+      "count": 84
+    },
+    {
+      "category": "Robbery",
+      "count": 73
+    },
+    {
+      "category": "Murder",
+      "count": 68
+    }
+  ],
+  "district_crimes": [
+    {
+      "district": "Koppal",
+      "count": 86
+    },
+    {
+      "district": "Dakshina Kannada",
+      "count": 77
+    },
+    {
+      "district": "Udupi",
+      "count": 68
+    },
+    {
+      "district": "Dharwad",
+      "count": 53
+    },
+    {
+      "district": "Haveri",
+      "count": 52
+    },
+    {
+      "district": "Raichur",
+      "count": 50
+    },
+    {
+      "district": "Chamarajanagara",
+      "count": 45
+    },
+    {
+      "district": "Kalaburagi",
+      "count": 45
+    },
+    {
+      "district": "Yadgir",
+      "count": 44
+    },
+    {
+      "district": "Tumakuru",
+      "count": 42
+    },
+    {
+      "district": "Uttara Kannada",
+      "count": 41
+    },
+    {
+      "district": "Mysuru North",
+      "count": 40
+    },
+    {
+      "district": "Bidar",
+      "count": 39
+    },
+    {
+      "district": "Hubballi Urban",
+      "count": 39
+    },
+    {
+      "district": "Chitradurga",
+      "count": 38
+    },
+    {
+      "district": "Mysuru",
+      "count": 37
+    },
+    {
+      "district": "Gadag",
+      "count": 35
+    },
+    {
+      "district": "Chikkamagaluru",
+      "count": 32
+    },
+    {
+      "district": "Bangalore Rural",
+      "count": 24
+    },
+    {
+      "district": "Chamarajanagar East",
+      "count": 21
+    },
+    {
+      "district": "Hassan",
+      "count": 20
+    },
+    {
+      "district": "Belagavi",
+      "count": 19
+    },
+    {
+      "district": "Chikkaballapura",
+      "count": 19
+    },
+    {
+      "district": "Kolar",
+      "count": 18
+    },
+    {
+      "district": "Kodagu",
+      "count": 16
+    }
+  ],
+  "top_police_stations": [
+    {
+      "station": "Udupi Station 3",
+      "count": 68
+    },
+    {
+      "station": "Dakshina Kannada Station 1",
+      "count": 60
+    },
+    {
+      "station": "Raichur Station 3",
+      "count": 50
+    },
+    {
+      "station": "Yadgir Station 2",
+      "count": 44
+    },
+    {
+      "station": "Tumakuru Station 4",
+      "count": 42
+    },
+    {
+      "station": "Mysuru North Station 4",
+      "count": 40
+    },
+    {
+      "station": "Bidar Station 4",
+      "count": 39
+    },
+    {
+      "station": "Mysuru Station 3",
+      "count": 37
+    },
+    {
+      "station": "Chikkamagaluru Station 1",
+      "count": 32
+    },
+    {
+      "station": "Chamarajanagara Station 2",
+      "count": 28
+    }
+  ],
+  "top_investigating_officers": [
+    {
+      "officer": "Anil Rao",
+      "count": 19
+    },
+    {
+      "officer": "Manjunath Hegde",
+      "count": 18
+    },
+    {
+      "officer": "Sandeep Bhat",
+      "count": 17
+    },
+    {
+      "officer": "Karan Madhav",
+      "count": 16
+    },
+    {
+      "officer": "Harish Hegde",
+      "count": 15
+    },
+    {
+      "officer": "Rajesh Kumar",
+      "count": 15
+    },
+    {
+      "officer": "Shankar Murthy",
+      "count": 15
+    },
+    {
+      "officer": "Amit Bhat",
+      "count": 14
+    },
+    {
+      "officer": "Girish Kulkarni",
+      "count": 13
+    },
+    {
+      "officer": "Chandrashekar Nayak",
+      "count": 13
+    }
+  ],
+  "case_status_distribution": [
+    {
+      "status": "Open",
+      "count": 219
+    },
+    {
+      "status": "Under Investigation",
+      "count": 205
+    },
+    {
+      "status": "Pending Trial",
+      "count": 179
+    },
+    {
+      "status": "Closed",
+      "count": 203
+    },
+    {
+      "status": "Chargesheet Filed",
+      "count": 194
+    }
+  ],
+  "gravity_distribution": [
+    {
+      "gravity": "Non-Heinous",
+      "count": 627
+    },
+    {
+      "gravity": "Heinous",
+      "count": 373
+    }
+  ]
+}

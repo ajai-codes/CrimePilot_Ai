@@ -1,0 +1,80 @@
+{
+  "insights": [
+    {
+      "id": "ins-1",
+      "title": "Weekend Vehicle Theft Spike",
+      "description": "Vehicle theft incidents are increasing around Whitefield Metro Station every weekend.",
+      "confidence": 94,
+      "category": "Vehicle Theft",
+      "generated_time": "10 mins ago",
+      "risk_level": "High",
+      "recommendation": "Increase night patrols between 8 PM and 11 PM near Metro parking lots.",
+      "graph_data": [
+        12,
+        14,
+        25,
+        28,
+        10,
+        8,
+        9
+      ]
+    },
+    {
+      "id": "ins-2",
+      "title": "Salary Day Cyber Frauds",
+      "description": "Cyber crime complaints show an increase of 22% immediately after monthly salary credit dates (28th-3rd).",
+      "confidence": 88,
+      "category": "Cyber Crime",
+      "generated_time": "1 hour ago",
+      "risk_level": "Medium",
+      "recommendation": "Issue public safety text advisories and raise alertness at cyber crime desk cells.",
+      "graph_data": [
+        5,
+        6,
+        8,
+        19,
+        21,
+        18,
+        7
+      ]
+    },
+    {
+      "id": "ins-3",
+      "title": "Late Evening Robbery Peaks",
+      "description": "Robbery incidents in commercial subdivisions show peak patterns between 8 PM and 11 PM on Saturdays.",
+      "confidence": 92,
+      "category": "Robbery",
+      "generated_time": "3 hours ago",
+      "risk_level": "High",
+      "recommendation": "Deploy beat staff vehicles with flashing red beacons at high-risk commercial zones.",
+      "graph_data": [
+        2,
+        3,
+        5,
+        8,
+        18,
+        22,
+        4
+      ]
+    },
+    {
+      "id": "ins-4",
+      "title": "Housebreaking in Dharwad Hubs",
+      "description": "Locked residential quarters in Dharwad subdivisions show repeated burglaries during summer vacation months.",
+      "confidence": 85,
+      "category": "Burglary",
+      "generated_time": "1 day ago",
+      "risk_level": "Medium",
+      "recommendation": "Deploy local block officers to inspect locked residences and schedule daily neighborhood rounds.",
+      "graph_data": [
+        4,
+        5,
+        12,
+        15,
+        18,
+        9,
+        3
+      ]
+    }
+  ]
+}

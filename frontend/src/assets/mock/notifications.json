@@ -1,0 +1,38 @@
+[
+  {
+    "id": "not-1",
+    "title": "Critical Vehicle Theft Surge",
+    "description": "Whitefield Metro parking area flagged for potential vehicle theft surges between 8 PM and 11 PM tonight.",
+    "time": "5 mins ago",
+    "severity": "danger",
+    "read": false,
+    "actionPath": "/patrol"
+  },
+  {
+    "id": "not-2",
+    "title": "AI Crime Projections Synced",
+    "description": "Predictions model recalibrated for August cycle. High Risk tagged in Bengaluru Urban and Dakshina Kannada.",
+    "time": "20 mins ago",
+    "severity": "warning",
+    "read": false,
+    "actionPath": "/prediction"
+  },
+  {
+    "id": "not-3",
+    "title": "New Crime Trend Pattern Found",
+    "description": "An correlation trend of post-salary day digital phishing frauds has been compiled by the LLM RAG engine.",
+    "time": "1 hour ago",
+    "severity": "info",
+    "read": false,
+    "actionPath": "/patterns"
+  },
+  {
+    "id": "not-4",
+    "title": "Weekly Report Ready",
+    "description": "Weekly Operational Summary Dossier compiled and signed off. Printable preview ready in Reports grid.",
+    "time": "3 hours ago",
+    "severity": "success",
+    "read": true,
+    "actionPath": "/reports"
+  }
+]

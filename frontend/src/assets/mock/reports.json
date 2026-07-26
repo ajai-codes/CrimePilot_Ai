@@ -1,0 +1,72 @@
+{
+  "templates": [
+    {
+      "id": "tpl-w",
+      "name": "Weekly Operational Summary",
+      "scope": "State-wide",
+      "frequency": "Weekly",
+      "desc": "Compiles district crime densities, predicted high-risk zones, and active patrol beats."
+    },
+    {
+      "id": "tpl-m",
+      "name": "Monthly Law Enforcement Review",
+      "scope": "Division-wide",
+      "frequency": "Monthly",
+      "desc": "Details officer caseload performances, arrest status ratios, and investigation day latencies."
+    },
+    {
+      "id": "tpl-d",
+      "name": "District Crime Hotspot Analysis",
+      "scope": "District-specific",
+      "frequency": "On-Demand",
+      "desc": "GIS hotspot overlays and localized predictions mapped for selected districts."
+    },
+    {
+      "id": "tpl-c",
+      "name": "Crime Category Trend Audit",
+      "scope": "IPC Category-specific",
+      "frequency": "Monthly",
+      "desc": "Analyzes timeline trends, seasonal cycles, and spatial growth for specific offenses."
+    },
+    {
+      "id": "tpl-o",
+      "name": "CID Officer Caseload Audit",
+      "scope": "Officer-specific",
+      "frequency": "On-Demand",
+      "desc": "Caseload distribution and chargesheet filing speeds ranked for CID personnel."
+    },
+    {
+      "id": "tpl-custom",
+      "name": "Custom Operational Query Report",
+      "scope": "User-Defined",
+      "frequency": "On-Demand",
+      "desc": "Custom compilation matching user-defined district, station, dates, and category parameters."
+    }
+  ],
+  "history": [
+    {
+      "id": "doc-103",
+      "name": "State Law & Order Weekly Dossier - Wk 30",
+      "type": "Weekly Summary",
+      "generated_date": "2026-07-26",
+      "generated_by": "System AI Engine",
+      "size": "1.2 MB"
+    },
+    {
+      "id": "doc-102",
+      "name": "South Division Crime Hotspot Review - July",
+      "type": "District Analysis",
+      "generated_date": "2026-07-20",
+      "generated_by": "Inspector Patil",
+      "size": "2.4 MB"
+    },
+    {
+      "id": "doc-101",
+      "name": "Phishing & Fraud Category Audit - Q2 Review",
+      "type": "Category Audit",
+      "generated_date": "2026-07-15",
+      "generated_by": "Sys. AI Engine",
+      "size": "1.8 MB"
+    }
+  ]
+}

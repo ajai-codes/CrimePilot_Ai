@@ -1,0 +1,37 @@
+[
+  {
+    "day": "Monday",
+    "predicted_count": 9,
+    "current_average": 8
+  },
+  {
+    "day": "Tuesday",
+    "predicted_count": 11,
+    "current_average": 9
+  },
+  {
+    "day": "Wednesday",
+    "predicted_count": 8,
+    "current_average": 8
+  },
+  {
+    "day": "Thursday",
+    "predicted_count": 12,
+    "current_average": 10
+  },
+  {
+    "day": "Friday",
+    "predicted_count": 15,
+    "current_average": 12
+  },
+  {
+    "day": "Saturday",
+    "predicted_count": 18,
+    "current_average": 14
+  },
+  {
+    "day": "Sunday",
+    "predicted_count": 10,
+    "current_average": 9
+  }
+]

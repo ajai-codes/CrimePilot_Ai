@@ -1,0 +1,22 @@
+{
+  "recent_questions": [
+    "Show theft cases in Bengaluru during the last 30 days.",
+    "Summarize cyber crime complaints in Mysuru.",
+    "Which police station has the highest pending FIRs?",
+    "Which district shows the highest increase in robbery?",
+    "Show all FIRs handled by Inspector Ravi Kumar.",
+    "Display vehicle theft trends this year."
+  ],
+  "pinned_queries": [
+    {
+      "id": "q-1",
+      "title": "Bengaluru vehicle theft hotspots",
+      "query": "Show vehicle theft hotspots in Bengaluru Urban"
+    },
+    {
+      "id": "q-2",
+      "title": "Cyber fraud post salary-day tracking",
+      "query": "Which fraud cases are logged between 28th and 5th?"
+    }
+  ]
+}

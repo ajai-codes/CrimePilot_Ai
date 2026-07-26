@@ -1,0 +1,58 @@
+{
+  "summary": {
+    "expected_cases_next_week": 73,
+    "high_risk_districts": 4,
+    "growth_rate_state": 8.4,
+    "confidence_rating": 91
+  },
+  "district_predictions": [
+    {
+      "district": "Bengaluru Urban",
+      "current_cases": 420,
+      "predicted_cases": 465,
+      "growth": 10.7,
+      "risk_score": 95,
+      "confidence": 94
+    },
+    {
+      "district": "Dakshina Kannada",
+      "current_cases": 218,
+      "predicted_cases": 235,
+      "growth": 7.8,
+      "risk_score": 88,
+      "confidence": 90
+    },
+    {
+      "district": "Kalaburagi",
+      "current_cases": 198,
+      "predicted_cases": 210,
+      "growth": 6.0,
+      "risk_score": 84,
+      "confidence": 89
+    },
+    {
+      "district": "Mysuru",
+      "current_cases": 152,
+      "predicted_cases": 168,
+      "growth": 10.5,
+      "risk_score": 79,
+      "confidence": 91
+    },
+    {
+      "district": "Dharwad",
+      "current_cases": 135,
+      "predicted_cases": 142,
+      "growth": 5.1,
+      "risk_score": 72,
+      "confidence": 88
+    },
+    {
+      "district": "Tumakuru",
+      "current_cases": 112,
+      "predicted_cases": 118,
+      "growth": 5.3,
+      "risk_score": 68,
+      "confidence": 85
+    }
+  ]
+}

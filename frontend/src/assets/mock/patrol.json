@@ -1,0 +1,62 @@
+[
+  {
+    "id": "PT-001",
+    "area": "Whitefield",
+    "district": "Bengaluru Urban",
+    "recommended_time": "8 PM\u201311 PM",
+    "priority": "High",
+    "officers_required": 4,
+    "reason": "Vehicle thefts increasing during evening hours. Historical telemetry suggests 85% spike in unmonitored parking lots.",
+    "assigned_unit": "Alpha Sector-4 Patrol"
+  },
+  {
+    "id": "PT-002",
+    "area": "Super Market Area",
+    "district": "Kalaburagi",
+    "recommended_time": "9 PM\u20131 AM",
+    "priority": "High",
+    "officers_required": 6,
+    "reason": "Commercial robberies spiked during shop closure times. Visible footprint recommended at main intersections.",
+    "assigned_unit": "Kalaburagi Beat Unit 3"
+  },
+  {
+    "id": "PT-003",
+    "area": "Kalignapatna",
+    "district": "Dakshina Kannada",
+    "recommended_time": "11 PM\u20134 AM",
+    "priority": "High",
+    "officers_required": 5,
+    "reason": "Beachfront/peripheral zones showing active drug distribution and night brawls. Intensive vehicular checking required.",
+    "assigned_unit": "Coastal Border Patrol"
+  },
+  {
+    "id": "PT-004",
+    "area": "Gokulam",
+    "district": "Mysuru",
+    "recommended_time": "2 PM\u20136 PM",
+    "priority": "Medium",
+    "officers_required": 2,
+    "reason": "Daytime burglary threats in residential areas with working professional couples away from home.",
+    "assigned_unit": "Mysuru Beat Unit 1"
+  },
+  {
+    "id": "PT-005",
+    "area": "Sira Road",
+    "district": "Tumakuru",
+    "recommended_time": "7 PM\u201310 PM",
+    "priority": "Medium",
+    "officers_required": 3,
+    "reason": "Highway robberies and truck parking safety issues rising in outskirts. Sector monitoring recommended.",
+    "assigned_unit": "Tumakuru Highway Patrol"
+  },
+  {
+    "id": "PT-006",
+    "area": "Keshwapur",
+    "district": "Dharwad",
+    "recommended_time": "6 PM\u20139 PM",
+    "priority": "Medium",
+    "officers_required": 2,
+    "reason": "Youth brawls and public assaults near college hostels and tea stalls. Foot patrols recommended.",
+    "assigned_unit": "Hubballi-Dharwad Beat 5"
+  }
+]

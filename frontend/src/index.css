@@ -1,0 +1,58 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  @apply bg-bgmain text-textdark font-sans antialiased;
+}
+
+.panel {
+  @apply bg-white border border-slate-200/80 shadow-card rounded-xl p-5;
+}
+
+.kpi-label {
+  @apply text-xs font-semibold uppercase tracking-wider text-textgray;
+}
+
+/* Custom Scrollbar for dashboard look */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #94a3b8;
+}
+
+/* Leaflet maps styling */
+.leaflet-container {
+  width: 100%;
+  height: 100%;
+  border-radius: 10px;
+  font-family: inherit;
+  z-index: 1;
+}
+
+/* Page transitions */
+.fade-in {
+  animation: fadeIn 200ms ease-out forwards;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(2px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

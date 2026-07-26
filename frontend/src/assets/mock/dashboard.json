@@ -1,0 +1,44 @@
+{
+  "total_firs": 2487,
+  "open_cases": 486,
+  "chargesheet_filed": 391,
+  "high_risk_areas": 18,
+  "predicted_incidents_next_week": 73,
+  "recent_activities": [
+    {
+      "id": 1,
+      "time": "2 mins ago",
+      "action": "New FIR registered",
+      "details": "Theft reported at Indiranagar, Bengaluru Urban",
+      "type": "warning"
+    },
+    {
+      "id": 2,
+      "time": "15 mins ago",
+      "action": "Chargesheet filed",
+      "details": "FIR-0912/2026 submittted to JMFC court, Mysuru",
+      "type": "success"
+    },
+    {
+      "id": 3,
+      "time": "1 hour ago",
+      "action": "Patrol dispatched",
+      "details": "Alpha Unit deployed in Whitefield, high theft probability zone",
+      "type": "info"
+    },
+    {
+      "id": 4,
+      "time": "3 hours ago",
+      "action": "Arrest made",
+      "details": "Accused Ramesh K. apprehended in cyber fraud case, Dharwad",
+      "type": "success"
+    },
+    {
+      "id": 5,
+      "time": "5 hours ago",
+      "action": "Alert",
+      "details": "Suspicious gang activity spike predicted in Mangaluru port area",
+      "type": "danger"
+    }
+  ]
+}

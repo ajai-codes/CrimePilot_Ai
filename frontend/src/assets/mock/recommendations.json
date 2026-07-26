@@ -1,0 +1,80 @@
+[
+  {
+    "id": "rec-01",
+    "area": "Whitefield Metro Station Parking",
+    "district": "Bengaluru Urban",
+    "crime_type": "Vehicle Theft",
+    "priority": "High",
+    "officers_required": 4,
+    "recommended_time": "8:00 PM - 11:00 PM",
+    "reason": "Vehicle theft logs indicate a 25% spike around transit parking spaces during weekend late commute hours.",
+    "confidence": 96,
+    "lat": 12.9698,
+    "lng": 77.75
+  },
+  {
+    "id": "rec-02",
+    "area": "Kalignapatna Coastal Beat",
+    "district": "Dakshina Kannada",
+    "crime_type": "Drug Offence",
+    "priority": "High",
+    "officers_required": 3,
+    "recommended_time": "11:00 PM - 3:00 AM",
+    "reason": "Seizure logs and localized informant alerts indicate illegal logistics shipments during high tide cycles.",
+    "confidence": 92,
+    "lat": 12.871,
+    "lng": 74.843
+  },
+  {
+    "id": "rec-03",
+    "area": "Super Market Division",
+    "district": "Kalaburagi",
+    "crime_type": "Robbery",
+    "priority": "High",
+    "officers_required": 4,
+    "recommended_time": "6:00 PM - 9:00 PM",
+    "reason": "AI models predict high correlation of purse snatching near jewelry retail shops on festival days.",
+    "confidence": 94,
+    "lat": 17.332,
+    "lng": 76.832
+  },
+  {
+    "id": "rec-04",
+    "area": "Hebbal Outer Ring Road Corridor",
+    "district": "Bengaluru Urban",
+    "crime_type": "Theft",
+    "priority": "Medium",
+    "officers_required": 2,
+    "recommended_time": "10:00 PM - 1:00 AM",
+    "reason": "Recurring burglaries and passenger luggage snatching registered from outer metropolitan drop zones.",
+    "confidence": 88,
+    "lat": 13.035,
+    "lng": 77.597
+  },
+  {
+    "id": "rec-05",
+    "area": "Gokul Road Subdivision",
+    "district": "Dharwad",
+    "crime_type": "Assault",
+    "priority": "Medium",
+    "officers_required": 2,
+    "recommended_time": "9:00 PM - 11:30 PM",
+    "reason": "Drunk brawls and group fights reported around public bar facilities during weekend evening shifts.",
+    "confidence": 85,
+    "lat": 15.365,
+    "lng": 75.123
+  },
+  {
+    "id": "rec-06",
+    "area": "Mysuru Palace Boulevard Grid",
+    "district": "Mysuru",
+    "crime_type": "Pickpocketing",
+    "priority": "Low",
+    "officers_required": 2,
+    "recommended_time": "4:00 PM - 7:00 PM",
+    "reason": "Tourism crowd clusters correlate with petty pickpocketing cases in Palace square zones.",
+    "confidence": 82,
+    "lat": 12.305,
+    "lng": 76.655
+  }
+]

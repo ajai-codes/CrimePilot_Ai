@@ -1,0 +1,16 @@
+fir_number,crime_type,date,time,area,latitude,longitude,district,police_station,status
+1001,Theft,2025-05-12,21:00,Whitefield,12.9698,77.7500,Bangalore East,Whitefield PS,Open
+1002,Robbery,2025-05-15,22:30,MG Road,12.9756,77.6068,Bangalore Central,MG Road PS,Open
+1003,Theft,2025-05-16,20:45,Whitefield,12.9702,77.7495,Bangalore East,Whitefield PS,Closed
+1004,Fraud,2025-05-18,14:10,Indiranagar,12.9719,77.6412,Bangalore East,Indiranagar PS,Open
+1005,Theft,2025-05-19,21:30,Whitefield,12.9690,77.7510,Bangalore East,Whitefield PS,Open
+1006,Murder,2025-05-20,02:15,Electronic City,12.8452,77.6602,Bangalore South,Electronic City PS,Open
+1007,Robbery,2025-05-22,23:00,MG Road,12.9760,77.6070,Bangalore Central,MG Road PS,Closed
+1008,Theft,2025-05-23,20:50,Whitefield,12.9695,77.7505,Bangalore East,Whitefield PS,Open
+1009,Fraud,2025-05-25,11:20,Koramangala,12.9352,77.6245,Bangalore South,Koramangala PS,Open
+1010,Theft,2025-05-26,21:10,Whitefield,12.9700,77.7498,Bangalore East,Whitefield PS,Closed
+1011,Robbery,2025-05-27,22:45,MG Road,12.9758,77.6065,Bangalore Central,MG Road PS,Open
+1012,Theft,2025-05-29,21:05,Whitefield,12.9699,77.7502,Bangalore East,Whitefield PS,Open
+1013,Assault,2025-05-30,19:30,Jayanagar,12.9250,77.5938,Bangalore South,Jayanagar PS,Open
+1014,Theft,2025-06-01,20:55,Whitefield,12.9701,77.7501,Bangalore East,Whitefield PS,Open
+1015,Fraud,2025-06-03,15:40,HSR Layout,12.9116,77.6389,Bangalore South,HSR Layout PS,Closed
